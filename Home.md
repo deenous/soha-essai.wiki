@@ -11,7 +11,7 @@ Welcome to the soha-essai wiki!
      </td>
    </tr>
    <tr>
-      <td>CHABI YAROU</td>
+      <td>CHABI YAROU Nourou - Dine</td>
       <td>12 Fevrier 1986</td>
    </tr>
   </table>
