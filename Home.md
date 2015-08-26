@@ -4,7 +4,10 @@ Welcome to the soha-essai wiki!
    <table border = '1'>
    <tr>
      <td>
-            Nourou Dine
+            Nom & preoms
+     </td>
+     <td>
+            Date de naissance
      </td>
    </tr>
   </border>
