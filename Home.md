@@ -14,6 +14,6 @@ Welcome to the soha-essai wiki!
       <td>CHABI YAROU</td>
       <td>12 Fevrier 1986</td>
    </tr>
-  </border>
+  </table>
 </form>
 </html>
