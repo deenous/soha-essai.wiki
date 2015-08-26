@@ -1,7 +1,7 @@
 Welcome to the soha-essai wiki!
 <html>
 <form>
-   <table border ='1'>
+   <table border = '1'>
    <tr>
      <td>
             Nourou Dine
